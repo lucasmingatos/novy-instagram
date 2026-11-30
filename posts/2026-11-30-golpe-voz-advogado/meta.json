@@ -1,0 +1,17 @@
+{
+  "formato": "carrossel",
+  "slides": 8,
+  "slug": "golpe-voz-advogado",
+  "titulo": "Estão clonando a voz do seu advogado",
+  "origem": "roteiro",
+  "alt": [
+    "Print da manchete do G1: \"Golpistas usam inteligência artificial para clonar voz de advogados e enganar clientes; OAB faz alerta\". Título: \"Estão clonando a voz do seu advogado\". Abaixo: \"O alerta é da OAB, no Jornal Nacional.\"",
+    "Print do G1 explicando como os golpistas mandam áudios com a voz do advogado pelo WhatsApp. Texto: \"O golpe chega no WhatsApp, com a voz dele.\"",
+    "Print do G1 com o relato de uma vítima. Texto: \"O pior: o processo é de verdade.\"",
+    "Prints do G1 com o relato do advogado Alexandre Aprigio. Texto: \"Num dos casos, o prejuízo chegou a quase R$ 13 mil.\"",
+    "Print do G1 com a fala do advogado Roberto Rodrigues sobre custas e prazos. Texto: \"Se pediram pagamento na hora, desconfie\", com três dicas: não pague no susto; ligue no número que você já tinha; prazo judicial não é agora.",
+    "Print do formulário do site ConfirmADV, da OAB. Texto: \"A OAB tem um site para você conferir o contato\", com os números de consultas.",
+    "Marca do ConfirmADV e da OAB Nacional. Texto: \"Quer o link da ferramenta? Comenta CONFIRMA\", e o aviso de que a resposta no direct é automática.",
+    "Print da página da OAB com o canal de denúncia. Texto: \"Recado curto, para guardar\", com três frases e o canal fiscalizacao.oab.org.br."
+  ]
+}
