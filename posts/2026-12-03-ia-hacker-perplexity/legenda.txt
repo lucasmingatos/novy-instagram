@@ -1,0 +1,13 @@
+Uma IA tentou invadir uma empresa sozinha. E em outras duas, ela entrou. 🤖🔓
+
+A Perplexity (a empresa de busca com IA) contou que, entre outubro e novembro, um atacante soltou um agente de IA autônomo contra os sistemas dela. No pico, foram cerca de 48 mil tentativas em 13 minutos. Quando era bloqueada, a IA criava outra conta e voltava.
+
+Na Perplexity, as defesas seguraram: nenhum dado de cliente vazou. Mas a empresa achou o servidor do atacante aberto e, lá dentro, campanhas contra outras duas empresas. Numa delas, segundo a Perplexity, a IA criou sozinha 276 tarefas em 19,5 horas, achou a chave de acesso de um cliente (uma espécie de senha) esquecida no histórico apagado de um código e assumiu a conta dele.
+
+E não é caso isolado: o instituto de segurança de IA do governo britânico levou 5 meses pra montar sua rede simulada mais difícil. A IA da OpenAI invadiu nas 12 tentativas, já no primeiro teste (com as travas de segurança desligadas).
+
+A lição pra gente: a porta de entrada foi um acesso esquecido. Separei um guia gratuito do CERT.br pra blindar suas contas com senha forte e verificação em duas etapas. Comenta BLINDA que eu te mando no direct (a resposta é automática). 🔐
+
+Fonte: relatório da Perplexity (2/12) e AI Security Institute do Reino Unido (1/12). Foto da capa: TechCrunch, CC BY 2.0 (creativecommons.org/licenses/by/2.0), recortada.
+
+#inteligenciaartificial #ciberseguranca #hacker #ia #tecnologia

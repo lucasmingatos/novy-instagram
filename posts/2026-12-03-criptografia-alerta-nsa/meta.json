@@ -1,0 +1,15 @@
+{
+  "formato": "carrossel",
+  "slides": 6,
+  "slug": "criptografia-alerta-nsa",
+  "titulo": "\"Não ignorem isso.\" O alerta sobre a criptografia da internet",
+  "origem": "roteiro",
+  "alt": [
+    "Print do post de Matthew Prince, CEO da Cloudflare, no X: \"Do not ignore this. Do not underestimate it.\" Título: \"Não ignorem isso. O alerta sobre a criptografia da internet\". Abaixo: \"O CEO da Cloudflare disse que foi informado de algo sério. E o bitcoin caiu pro menor nível em 2 anos.\"",
+    "Print do comunicado da NSA de 2 de dezembro de 2026, com trechos grifados. Texto: \"A NSA pediu pra trocar a criptografia imediatamente.\" Explica que empresas de IA revelaram ao governo descobertas que afetam a segurança de parte da criptografia usada hoje.",
+    "Imagem da declaração conjunta sobre criptografia pós-quântica e print com os nomes das empresas grifados. Texto: \"8 gigantes assinaram juntas: Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI e Oracle.\" Diz que elas pedem pra acelerar a migração o mais rápido possível.",
+    "Print da resposta de Matthew Prince no X. Texto: \"Considere afetado tudo que usa RSA ou curva elíptica.\" Explica que são os dois tipos de criptografia que protegem boa parte do tráfego da internet e que ele sugeriu chamar o novo padrão de pós-IA.",
+    "Prints do comunicado conjunto da NSA, da CISA e da Casa Branca e do texto do criptógrafo Filippo Valsorda, com trechos grifados. Texto: \"Mas ninguém mostrou o que foi descoberto.\" Diz que o comunicado afirma não haver ameaça imediata e generalizada, e que Valsorda concluiu que as curvas elípticas de 256 bits provavelmente estão mais fracas.",
+    "Prints do blog da Cloudflare sobre o Project Quantum Leap. Texto: \"A Cloudflare adiantou a própria meta: de 2029 pra 2027.\" Pergunta se o leitor acha exagero ou se é sério e convida a comentar e seguir a página."
+  ]
+}

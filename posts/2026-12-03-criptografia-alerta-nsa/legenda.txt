@@ -1,0 +1,15 @@
+"Não ignorem isso." Foi o que o CEO da Cloudflare, Matthew Prince, escreveu de madrugada sobre a criptografia que protege a internet. 🔐
+
+A NSA, agência de segurança dos EUA, disse em 2/12 que empresas de IA revelaram ao governo descobertas que afetam a segurança de parte da criptografia usada hoje. E pediu pra acelerar imediatamente a troca pela criptografia pós-quântica, o padrão feito pra resistir a computadores quânticos.
+
+Logo depois, Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI e Oracle soltaram uma declaração conjunta apoiando essa orientação. Prince disse que foram informados sobre algo sério, mas que ainda não podem contar os detalhes. Quando perguntaram o que estava em risco, ele respondeu pra considerar afetado tudo que usa RSA ou curva elíptica.
+
+O mercado reagiu: o bitcoin caiu quase 13% nesta quinta, pro menor nível em dois anos. E a Cloudflare adiantou de 2029 pra 2027 a meta de ficar totalmente pós-quântica.
+
+O porém: ninguém publicou o que foi descoberto. Um comunicado conjunto da NSA, da CISA e da Casa Branca diz que não há "ameaça imediata e generalizada". O criptógrafo Filippo Valsorda leu o comunicado técnico e concluiu que as curvas elípticas de 256 bits provavelmente estão mais fracas do que se pensava.
+
+Você acha exagero ou é sério? Comenta aí. 👇
+
+Fonte: NSA, CISA, declaração conjunta das empresas, blog da Cloudflare, Reuters e Filippo Valsorda.
+
+#inteligenciaartificial #criptografia #ciberseguranca #ia #tecnologia

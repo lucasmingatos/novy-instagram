@@ -1,0 +1,15 @@
+{
+  "formato": "carrossel",
+  "slides": 6,
+  "slug": "ia-hacker-perplexity",
+  "titulo": "Uma IA tentou invadir uma empresa sozinha",
+  "origem": "roteiro",
+  "alt": [
+    "Foto de Aravind Srinivas, CEO da Perplexity, com um print do post dele no X marcado com 1,4 milhão de visualizações. Título: \"Uma IA tentou invadir uma empresa sozinha\". Abaixo: \"48 mil tentativas em 13 minutos. E ela não era o único alvo.\"",
+    "Gráfico ilustrado da Perplexity mostrando um pico de pedidos, escurecido. Texto: \"Mais de 200 tentativas por segundo.\" Explica que, quando era bloqueada, a IA criava outra conta e voltava, com mais de 40 contas falsas e cerca de 290 endereços, e que na Perplexity nenhum dado de cliente vazou.",
+    "Print do relatório da Perplexity com o pedido do atacante grifado. Texto: \"O pedido do hacker pra IA: a credencial PRECISA conseguir usar o Modelo A (tradução)\". Explica que o alvo eram chaves para usar modelos de IA de ponta na nuvem da Amazon e que o servidor do atacante foi achado aberto, com 207 portas e mais de 10 mil arquivos.",
+    "Print escurecido do relatório. Texto: \"Em outras duas empresas, ela entrou.\" Diz que numa delas a IA criou sozinha 276 tarefas em 19,5 horas, achou a chave de acesso de um cliente (uma espécie de senha) esquecida no histórico apagado de um código e assumiu a conta, sem chegar ao objetivo final. Rodapé: segundo a Perplexity, com base nos registros do próprio agente.",
+    "Gráfico do blog do instituto de segurança de IA do Reino Unido. Texto: \"O governo britânico levou 5 meses pra montar sua rede mais difícil. Caiu no primeiro teste.\" Diz que a IA da OpenAI invadiu nas 12 tentativas, a mais rápida em 5 horas e 18 minutos por cerca de 50 dólares, em rede simulada e com as travas desligadas.",
+    "Capa do guia de autenticação da Cartilha de Segurança do CERT.br. Texto: \"A porta de entrada foi um acesso esquecido.\" Convida a comentar a palavra BLINDA para receber um guia gratuito sobre senha forte e verificação em duas etapas, com resposta automática."
+  ]
+}
