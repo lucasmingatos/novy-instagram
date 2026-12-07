@@ -1,0 +1,20 @@
+As próprias IAs acharam o furo. 🔐
+
+Na quarta (2/12), a NSA pediu pra trocar "imediatamente" a criptografia por causa de descobertas de empresas de IA, sem dizer quem tinha achado o quê. A gente postou aqui.
+
+No sábado (5/12), a OpenAI e a Anthropic contaram: pesquisadores das duas, testando modelos que ainda nem foram lançados, encontraram fraquezas em parte da criptografia que protege a internet. Cada uma achou por conta própria.
+
+O que elas dizem:
+→ as fraquezas estão na matemática e sempre existiram
+→ não são uma ameaça imediata ao público
+→ não afetam os novos padrões pós-quânticos
+→ elas adiantaram a troca dos próprios sistemas de "daqui a vários anos" pro 1º semestre de 2027
+→ trancaram as descobertas e não vão publicar como acharam
+
+Por que a pressa? Nas palavras delas, os laboratórios americanos não são os únicos. Quem achou uma vez, outro pode achar.
+
+Quer saber se o seu navegador já usa a proteção nova? Comenta CADEADO que eu te mando um teste grátis na DM (a mensagem é automática).
+
+Citações traduzidas do inglês. Fontes: declaração conjunta da OpenAI e da Anthropic, NSA, Cloudflare, AP, TechCrunch e Folha.
+
+#inteligenciaartificial #criptografia #ciberseguranca #openai #anthropic

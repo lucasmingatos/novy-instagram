@@ -1,0 +1,17 @@
+{
+  "formato": "carrossel",
+  "slides": 8,
+  "slug": "ia-achou-furo-criptografia",
+  "titulo": "OpenAI e Anthropic admitem: com as IAs delas, acharam furos na criptografia da internet",
+  "origem": "roteiro",
+  "alt": [
+    "Print do título da declaração conjunta da Anthropic e da OpenAI, de 5 de dezembro de 2026, sobre criptografia. Título: \"OpenAI e Anthropic admitem: com as IAs delas, acharam furos na criptografia da internet\". Abaixo: \"Foi testando modelos que ainda nem foram lançados.\"",
+    "Recorte da capa do post anterior da @novytech.dev sobre o alerta da NSA e print do comunicado da agência. Texto: \"Lembra do alerta da NSA, na quarta (2/12)?\" Explica que a agência pediu pra trocar a criptografia imediatamente por causa de descobertas de empresas de IA, sem dizer quem achou o quê.",
+    "Arte oficial da OpenAI com o título da declaração conjunta e o primeiro parágrafo grifado. Texto: \"Agora elas contaram: foi com as IAs delas.\" Citação traduzida: pesquisadores da Anthropic e da OpenAI encontraram, separadamente, fraquezas em parte da criptografia que protege a internet, enquanto testavam modelos ainda não lançados.",
+    "Print da manchete do TechCrunch dizendo que as falhas não são uma ameaça imediata e trecho da declaração grifado. Texto: \"O furo sempre esteve lá. Só ninguém tinha visto.\" Explica que, segundo as empresas, as fraquezas estão na matemática, sempre existiram e não são ameaça imediata ao público.",
+    "Prints da declaração com o primeiro semestre de 2027 e a restrição das descobertas grifados. Texto: \"Elas mesmas correram: de daqui a vários anos pra 2027.\" Diz que as duas empresas adiantaram a troca dos próprios sistemas e não vão publicar como nem quando acharam as falhas.",
+    "Prints da declaração (\"os laboratórios americanos não são os únicos\") e do comunicado da NSA grifados. Texto: \"E por que a pressa? Outros podem achar o mesmo furo.\" Cita o aviso da NSA de que há quem guarde dados criptografados hoje pra tentar abrir depois.",
+    "Print da página de teste da Cloudflare com o resultado dizendo que a conexão é pós-quântica. Texto: \"Quer saber se o seu navegador já usa a proteção nova?\" Pede pra comentar a palavra CADEADO para receber o link por mensagem automática.",
+    "Print do blog da Cloudflare dizendo que os principais navegadores já ligam a proteção por padrão. Texto: \"O que você faz hoje: atualizar.\" Diz que navegador e apps atualizados já recebem a proteção nova e convida a seguir a @novytech.dev."
+  ]
+}
