@@ -1,0 +1,15 @@
+Uma IA ajudou a resolver um dos maiores enigmas da matemática. E o prêmio de US$ 1 milhão virou uma briga de "de quem é o mérito?". 🤯
+
+Resumo:
+• Em 1859, Bernhard Riemann deixou uma hipótese sobre como os números primos se espalham até o infinito. Ninguém conseguiu provar.
+• Em 20/11, Levent Alpöge, matemático da Anthropic (a empresa do Claude), divulgou uma prova feita com uma versão interna do Claude.
+• A prova foi escrita num programa que confere cada passo. A comunidade do Lean disse ter "total confiança" de que está correta. Ainda falta sair em revista científica.
+• O Clay Institute, que paga US$ 1 milhão por essa solução, diz que ainda não decidiu como dar o crédito: "as regras do prêmio foram feitas numa era pré-IA" (tradução).
+• Na segunda (07/12), Alpöge disse que resolveu outros problemas famosos com a ajuda do Claude. Essas provas ainda não foram divulgadas.
+• Na terça (08/12), o assunto chegou no Jornal Nacional: "As pessoas estão em choque".
+
+E aí: o mérito é do humano, da IA ou da empresa? Comenta aí 👇
+
+Fontes: Clay Mathematics Institute, BBC, Scientific American, blog da comunidade Lean, MIT, post de Levent Alpöge no X e Jornal Nacional (08/12). Fotos: Bernhard Riemann (1863, domínio público); Levent Alpöge por Marlene Ruf (CC BY-SA 2.0 de); Jornal Nacional/Reprodução.
+
+#inteligenciaartificial #ia #matematica #claude #tecnologia

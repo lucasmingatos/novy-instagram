@@ -1,0 +1,17 @@
+{
+  "formato": "carrossel",
+  "slides": 8,
+  "slug": "ia-riemann-milhao",
+  "titulo": "Uma IA ajudou a resolver um problema de matemática de 167 anos. Ele vale US$ 1 milhão.",
+  "origem": "roteiro",
+  "alt": [
+    "Retrato em preto e branco do matemático alemão Bernhard Riemann, de 1863. Título: \"Uma IA ajudou a resolver um problema de matemática de 167 anos. Ele vale US$ 1 milhão.\" Abaixo: \"E agora ninguém sabe de quem é o prêmio.\"",
+    "Lousa verde do Jornal Nacional com o título Hipótese de Riemann e uma fórmula escrita a giz, e um recorte do manuscrito de 1859. Texto: \"Em 1859, o alemão Bernhard Riemann deixou um enigma sobre os números primos.\" Explica que, segundo o JN, é uma fórmula que arruma a bagunça dos números primos no infinito e que ninguém conseguiu provar até agora.",
+    "Foto pequena e redonda do matemático Levent Alpöge sobre fundo escuro. Texto: \"Em novembro, um matemático da Anthropic chegou com a prova. Feita com o Claude.\" Diz que ele usou uma versão interna da IA e que a prova foi escrita num programa que confere cada passo, com 17 milhões de linhas.",
+    "Print do blog da comunidade Lean com uma frase grifada e uma tabela de checagens aprovadas do MIT. Texto: \"E não era papo: o computador conferiu. Passou.\" Traz a frase traduzida \"Temos total confiança de que a prova do Alpöge para a Hipótese de Riemann está correta\" e avisa que falta sair em revista científica.",
+    "Print de uma manchete da BBC sobre o prêmio de 1 milhão de dólares e da nota do Clay Institute. Texto: \"O problema agora é outro: de quem é o US$ 1 milhão?\" Cita o presidente do Clay Institute, em tradução: \"As conversas continuam. Não decidimos\" e \"As regras do prêmio foram feitas numa era pré-IA\".",
+    "Print de um post de Levent Alpöge no X com um trecho grifado e o aviso de que as novas provas ainda não foram divulgadas. Texto: \"Na segunda, ele voltou dizendo que resolveu mais um monte.\" Diz que, em 7 de dezembro, ele afirmou ter provas de outros problemas famosos, como a conjectura abc, usando muito o Claude; o post passou de 8,8 milhões de visualizações.",
+    "Frame do Jornal Nacional com a lousa da Hipótese de Riemann. Texto: \"Na terça, chegou no JN: As pessoas estão em choque.\" Diz que a frase é do professor Evgeny Mukhin, da Universidade de Indiana, e que outro professor vai dar menos peso ao dever de casa porque o aluno manda a IA resolver.",
+    "Dois círculos lado a lado, com a foto do matemático de um lado e o símbolo zeta de giz do outro, e as palavras humano e IA. Texto: \"Então responde aí: o mérito é do humano ou da IA?\" Diz que nem os matemáticos sabem e convida a comentar e seguir a NovyTech."
+  ]
+}
