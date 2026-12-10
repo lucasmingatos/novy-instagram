@@ -1,0 +1,16 @@
+{
+  "formato": "carrossel",
+  "slides": 7,
+  "slug": "ia-achou-planeta-anao",
+  "titulo": "Uma IA achou um possível planeta anão escondido em fotos antigas",
+  "origem": "roteiro",
+  "alt": [
+    "Foto real de telescópio em preto e branco com um pequeno ponto marcado por dois tracinhos ao lado de uma estrela brilhante, e o print do post da Anthropic no X. Título: \"Uma IA achou um possível planeta anão escondido em fotos antigas\". Abaixo: \"Em menos de 5 horas. E ele estava nas fotos de telescópio havia mais de 10 anos.\"",
+    "Print, em inglês, do pedido feito à IA, com a frase \"Please find Planet 9\" grifada, e o print de um post do pesquisador no X. Texto: \"O pedido foi: Por favor, ache o Planeta 9 (tradução)\". Diz que quem pediu foi Nolan Koblischke, doutorando em Toronto que estuda galáxias e nunca tinha procurado planeta anão, e que ele incentivou a IA dizendo que ela era capaz.",
+    "Três fotos de telescópio em sequência mostrando um ponto que se move enquanto a estrela ao lado fica parada. Texto: \"A IA escreveu o próprio programa e testou 25 mil caminhos por pedaço do céu.\" Explica que ela procurou na faixa da Via Láctea, cheia de estrelas, e em menos de 5 horas achou um ponto suspeito.",
+    "Diagrama da órbita do objeto, por fora das órbitas de Netuno e Plutão. Texto: \"Ele estava nas fotos desde 2010. Ninguém tinha notado.\" Diz que ele aparece em fotos de 2010 a 2014, 2019, 2022 e 2023, e que achados desse brilho ficaram raros: 18 nos anos 2000, 8 nos anos 2010 e só 1 de 2020 a 2025.",
+    "Duas fotos de telescópio lado a lado: à esquerda, de 2010 a 2014, o lugar vazio; à direita, de 2019, um ponto exatamente no centro da marcação. Texto: \"A prova: uma foto de 2019 que a IA nem tinha usado.\" Explica que a foto do telescópio japonês Subaru mostrou o ponto onde a órbita previa, que não se trata de uma estrela e que as medidas foram enviadas ao órgão que registra esses achados.",
+    "Comparação de tamanho entre Plutão, em foto da NASA, o novo candidato, desenhado como uma bolinha bege, e o asteroide Hygiea. Texto: \"Tamanho estimado: de 700 a 900 km. Um terço de Plutão.\" Diz que no ponto mais distante ele fica quase 2 vezes mais longe do Sol que Plutão, que pode entrar perto do 20º lugar entre os maiores e que hoje só 5 planetas anões são oficiais.",
+    "Print da manchete da Folha sobre o possível planeta anão, com o nome TESS TNO-2 em destaque. Texto: \"Detalhe: o MIT achou o mesmo objeto ao mesmo tempo, sem saber.\" Diz que o estudo do MIT ainda não foi revisado por outros cientistas, que o doutorando virou coautor e cita a frase dele: o comando era simples o bastante para alguém de fora da astronomia ter escrito."
+  ]
+}

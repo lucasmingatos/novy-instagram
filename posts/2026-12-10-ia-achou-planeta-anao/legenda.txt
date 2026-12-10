@@ -1,0 +1,15 @@
+Pediram pra uma IA achar o Planeta 9. Ela não achou. Mas, em menos de 5 horas, achou um possível planeta anão escondido em fotos de telescópio de mais de 10 anos atrás. 🔭🪐
+
+Quem pediu foi o Nolan Koblischke, doutorando em Toronto que estuda galáxias (nunca tinha procurado planeta anão). O Claude, IA da Anthropic, escreveu o próprio programa de busca, testou até 25 mil caminhos por pedaço do céu e foi procurar na faixa da Via Láctea, onde quase ninguém olha.
+
+O ponto aparece em fotos de 2010 a 2014, 2019, 2022 e 2023. A prova mais forte: uma foto de 2019 do telescópio japonês Subaru, que a IA nem tinha usado, mostrou o objeto exatamente onde a órbita previa.
+
+Tamanho estimado: de 700 a 900 km, cerca de um terço de Plutão. Se for confirmado, entra perto do 20º lugar entre os maiores do tipo. Hoje, só 5 planetas anões são oficiais.
+
+Detalhe honesto: uma equipe do MIT achou o mesmo objeto ao mesmo tempo, sem saber, e chamou de TESS TNO-2. O doutorando virou coautor. Por enquanto, é candidato.
+
+A pergunta que fica: quantas descobertas estão paradas em fotos antigas, esperando alguém (ou alguma IA) olhar? 👀
+
+Citações em inglês traduzidas. Fontes: Anthropic (08/12), Folha de S.Paulo e Scientific American. Imagens: Pan-STARRS1, STScI, Subaru Telescope/NAOJ e NASA/JHUAPL/SwRI, via Anthropic.
+
+#inteligenciaartificial #astronomia #ia #espaco #tecnologia
