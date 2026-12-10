@@ -2,13 +2,13 @@
 
 Repositório privado com os posts do @novytech.dev. Uma pasta por post. O **Gomez** (bot do
 Instagram) lê daqui, decide quando publicar e publica. As artes e as legendas são feitas pelo
-Lucas com o Claude, a partir dos roteiros do Lucas, e só ficam prontas depois do ok dele.
+Lucas com o Claude, a partir dos roteiros do Lucas. Post de roteiro já chega `pronto`.
 
 ## Quem faz o quê
 
 | Quem | O quê |
 |---|---|
-| Lucas e Claude | Criam a pasta do post (imagens, `legenda.txt`, `meta.json`) com `status.txt` = `rascunho`. Depois do ok do Lucas, `status.txt` vira `pronto` |
+| Lucas e Claude | Criam a pasta do post (imagens, `legenda.txt`, `meta.json`). Post de roteiro já chega com `status.txt` = `pronto`; fica `rascunho` só quando o Lucas pede para segurar |
 | Gomez | Escolhe o dia e o horário, publica as pastas `pronto`, marca `publicado` e grava `publicado.json` |
 
 ## Pastas
@@ -27,7 +27,7 @@ Dentro de cada pasta de `posts/`:
   `titulo`, `origem` e `alt` (um texto alternativo por imagem, na ordem). Não tem data nem
   horário: quem decide é você.
 - `status.txt`, primeira linha:
-  - `rascunho`: em produção ou esperando o ok do Lucas. **Não publicar.**
+  - `rascunho`: em produção ou segurado pelo Lucas. **Não publicar.**
   - `pronto`: aprovado. Pode publicar quando você achar melhor.
   - `publicado`: já foi ao ar. Não publicar de novo.
   - qualquer outro valor, arquivo faltando ou pasta incompleta: não está pronto.
