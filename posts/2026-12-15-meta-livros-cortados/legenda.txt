@@ -1,0 +1,13 @@
+A Meta planejou escanear 20 milhões de livros pra treinar IA. E o método tava escrito num slide: cortar a lombada. 📚✂️
+
+Documentos internos liberados num processo de autores contra a Meta mostram o "Project Vellum". Depois que um juiz dos EUA decidiu, no caso da Anthropic, que treinar IA com livro pirata não vale, mas comprar e escanear pode, a Meta largou as bases piratas e ficou sem uns 6,5 milhões de livros.
+
+A solução: comprar livro físico em massa. Num painel de outubro de 2025, eram 2,39 milhões de livros comprados e 1,23 milhão escaneados. A meta era chegar a uns 20 milhões, "metade do que o Google tem" (tradução). Nos papéis aparecem até ideias de comprar o estoque inteiro de redes de livrarias e bibliotecas particulares, e de contratar um "exército de terceirizados" pra escanear.
+
+A Meta diz que os tribunais consideraram essa prática uso justo. Não disse se o projeto continua, e não está claro se os livros foram destruídos.
+
+E aí: comprar um livro e usar pra treinar uma IA que fala com bilhões de pessoas é justo? Comenta 👇
+
+Fontes: documentos do processo Kadrey v. Meta (via 404 Media e The Register), Politico, The Verge, Engadget e Olhar Digital (14/12).
+
+#inteligenciaartificial #meta #livros #direitosautorais #tecnologia

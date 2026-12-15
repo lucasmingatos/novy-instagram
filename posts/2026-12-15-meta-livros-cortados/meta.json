@@ -1,0 +1,16 @@
+{
+  "formato": "carrossel",
+  "slides": 7,
+  "slug": "meta-livros-cortados",
+  "titulo": "A Meta planejou escanear 20 milhões de livros pra treinar IA. Cortando a lombada.",
+  "origem": "roteiro",
+  "alt": [
+    "Print de um slide interno da Meta com a frase 'Buying a book, cutting off the spine, scanning the pages: Fine' grifada. Título: \"A Meta planejou escanear 20 milhões de livros pra treinar IA. Cortando a lombada.\" Abaixo: \"Tá num slide interno que veio à tona num processo.\"",
+    "Slide interno da Meta chamado 'Why book scanning?', com o cabeçalho do processo judicial no topo e duas linhas grifadas. Texto traduzido: \"Livro de site pirata: não pode. Comprar, cortar a lombada e escanear: tudo bem.\" Abaixo, a anotação \"ordem lá de cima\".",
+    "Dois recortes de documentos internos da Meta, um com a frase 'We have decided that we will no longer use Unsafe books datasets' e outro com 'we are down ~6.5M books', grifados. Texto: \"Antes, a IA da Meta usava livro pirata. Quando parou, ficou sem uns 6,5 milhões de livros.\" Explica que, em 2025, um juiz decidiu no caso da Anthropic que comprar e escanear pode, pirataria não.",
+    "Painel interno da Meta de outubro de 2025 com números contornados. Texto: \"Em outubro de 2025: 2,39 milhões de livros comprados. 1,23 milhão já escaneado.\" Diz que a meta era cerca de 20 milhões, metade do que o Google teria.",
+    "Recortes de linhas de um documento interno da Meta, empilhados como bilhetes, cada um com a tradução. Texto: \"Teve ideia de comprar o estoque inteiro de redes de livrarias. E bibliotecas particulares.\" Cita um exército de terceirizados, 1 milhão de livros por até 80 milhões de dólares e o impacto no estoque mundial de scanners.",
+    "Manchetes do 404 Media, The Verge e Olhar Digital sobre o projeto. Texto: \"A Meta diz que é legal: os tribunais consideraram essa prática uso justo (tradução).\" Diz que a empresa não informou se o projeto continua, que não está claro se os livros foram destruídos e que autores e editoras processam a Meta.",
+    "Slide interno da Meta escurecido ao fundo. Texto: \"Comprar um livro e usar pra treinar uma IA que fala com bilhões de pessoas. Justo ou não?\" Convida a comentar e a seguir a NovyTech."
+  ]
+}
